@@ -1,0 +1,15 @@
+**/node_modules
+**/dist
+**/build
+**/out
+**/coverage
+**/logs
+**/data
+**/tmp
+**/temp
+**/test
+**/tests
+**/test*
+
+**./venv
+**.env
